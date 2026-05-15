@@ -13,3 +13,13 @@ This project demonstrates the detection and mitigation of credential-based brute
 * Incident response workflow
 * MITRE ATT&CK mapping
 * Security hardening recommendations
+
+🛠 Technologies Used
+* Ubuntu Server
+* Kali Linux
+* Docker & Docker Compose
+* Python Flask
+* Hydra
+* Fail2Ban
+* UFW Firewall
+* Linux Logging
